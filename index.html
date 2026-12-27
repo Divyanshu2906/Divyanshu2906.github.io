@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f1117">
+  <title>Divyanshu Khoiya | Game Programmer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Divyanshu Khoiya</a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="games.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Divyanshu Khoiya</h1>
+  <p class="subtitle">Game Programmer Portfolio</p>
+  <p>I'm a Game Developer passionate about creating engaging and interactive games. I have hands-on experience in game development using Unity and C#. Have a look at my <a href="resume.html">resume</a> and my <a href="games.html">projects</a>.</p>
+  <div class="buttons">
+    <a class="btn alt" href="https://www.linkedin.com/in/divyanshu-khoiya/" target="_blank">LinkedIn</a>
+    <a class="btn alt" href="https://github.com/Divyanshu2906" target="_blank">GitHub</a>
+    <a class="btn alt" href="https://divyanshu-khoiya29.itch.io/" target="_blank">itch.io</a>
+  </div>
+
+  <div class="slideshow">
+    <img class="slide show" src="images/sky-path/1.jpg" alt="Sky Path">
+    <img class="slide" src="images/galaxy-strike/1.jpg" alt="Galaxy Strike">
+    <img class="slide" src="images/sharp-shooter/1.jpg" alt="Sharp Shooter">
+    <img class="slide" src="images/slot-machine/1.jpg" alt="Slot Machine Game">
+  </div>
+  <p class="caption" id="caption">Sky Path</p>
+
+  <p>I have built multiple games with Unity and C#, and also completed a three-month internship at Rural Games, where I contributed to a Ludo game. Right now I am working on my own top-down shooter game.</p>
+  <p>Want to talk? <a href="contact.html">Get in touch</a>.</p>
+</main>
+
+<footer>© Divyanshu Khoiya 2026</footer>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  const caption = document.getElementById('caption');
+  let current = 0;
+  setInterval(() => {
+    slides[current].classList.remove('show');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('show');
+    caption.textContent = slides[current].alt;
+  }, 3500);
+</script>
+</body>
+</html>
